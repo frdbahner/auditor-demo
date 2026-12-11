@@ -31,10 +31,10 @@ def generate_mock_data(num_records, start_time, filename):
     for i in range(1,num_records):
         hepscore23 = np.random.choice([18.4, 10.1, 26.5, 12.4 ])
         group_id = np.random.choice(["lhcb", "cms", "ilc", "atlas"])
+        owner = np.random.choice(["lhcbpr002", "cmspr002", "ilcpr002", "atlpr002"])
         site_id = np.random.choice(["site_id_1", "site_id_2", "site_id_3"])
-        user_nr = np.random.randint(1,10)
         node_nr = np.random.randint(1,8)
-        user = f"user-{group_id}-{user_nr:03d}"
+        user = f"{owner}@uni.de"
         record_id = f"htcondor-{i}"
         hours_to_add = generate_stop_time_duration(normal)
         stop_time = start_time + timedelta(hours=hours_to_add)
@@ -54,7 +54,8 @@ def generate_mock_data(num_records, start_time, filename):
                                hepscore23,
                                i,
                                group_id,
-                               node_nr
+                               node_nr,
+                               owner
                             )
                  )
         start_time = start_time + timedelta(seconds=60)

@@ -92,7 +92,7 @@ NumShadowStarts = 1
 NumSystemHolds = 0
 OrigMaxHosts = 1
 Out = "/ce_home/arc/sessiondir/{1}.comment"
-Owner = "{2}"
+Owner = "{13}"
 PeriodicRemove = (JobStatus == 1 && NumJobStarts > 0)
 ProcId = 0
 QDate = 1796780589

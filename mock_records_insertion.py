@@ -80,15 +80,17 @@ async def generate_mock_data(num_records, start_time):
         # --- Meta ---
         group_id = random.choice(["lhcb", "cms", "ilc", "atlas"])
         site_id = random.choice(["site_id_1", "site_id_2", "site_id_3"])
-        user_id = f"user-{i}"
+        owner   = group_id + 'pr002'
+        owner = owner.replace("atlas", "atl")
+        user_id = f"{owner}@uni.de"
 
         meta = Meta()
         meta = meta.insert("voms", ["/"+group_id])
         meta = meta.insert("group", [group_id])
         meta = meta.insert("site", [site_id])
+        meta = meta.insert("owner", [owner])
         meta = meta.insert("user", [user_id])
         meta = meta.insert("headnode", ["GlobalJobId"])
-        meta = meta.insert("infrastructure", ["grid"])
 
         # Attach meta
         record = record.with_meta(meta)
