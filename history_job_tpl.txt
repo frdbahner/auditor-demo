@@ -106,7 +106,7 @@ RemoteSysCpu = 5460.0
 RemoteUserCpu = {7}
 RemoteWallClockTime = {0}
 RequestCpus = 1
-RequestDisk = MAX({ 1024,(TransferInputSizeMB + 1) * 1.25 }) * 1024
+RequestDisk = DiskUsage
 RequestMemory = 16000
 Requirements = ((NumJobStarts == 0) && (SITE_RESOURCE)) && (TARGET.Arch == "X86_64") && (TARGET.OpSys == "LINUX") && (TARGET.Memory >= RequestMemory) && (TARGET.Cpus >= RequestCpus) && (TARGET.HasFileTransfer)
 ResidentSetSize = 10000000
