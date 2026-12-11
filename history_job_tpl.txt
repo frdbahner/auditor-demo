@@ -1,4 +1,4 @@
-"""ActivationDuration = {0}
+ActivationDuration = {0}
 ActivationExecutionDuration = {0}
 ActivationSetupDuration = 3
 ActivationTeardownDuration = 0
@@ -145,4 +145,5 @@ x509UserProxyFirstFQAN = "/atlas/Role=production/Capability=NULL"
 x509UserProxyFQAN = "/DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=atlpilo1/CN=614260/CN=Robot: ATLAS Pilot1,/atlas/Role=production/Capability=NULL,/atlas/Role=NULL/Capability=NULL,/atlas/usatlas/Role=NULL/Capability=NULL"
 x509userproxysubject = "/DC=ch/DC=cern/OU=Organic Units/OU=Users/CN=atlpilo1/CN=614260/CN=Robot: ATLAS Pilot1"
 x509UserProxyVOName = "atlas"
-*** Offset = 0 ClusterId = {5} ProcId = 0 Owner = "{2}" CompletionDate = {4}"""
+*** Offset = 0 ClusterId = {5} ProcId = 0 Owner = "{2}" CompletionDate = {4}
+
